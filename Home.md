@@ -12,6 +12,7 @@ This binding is only necessary if you want to refine your binding with the retur
 
 4. A Reset() method is available, which clears the Ninject cache of any activated instances, regardless of whether they remain in scope. You can call this method after each test to ensure that instances are reactivated, without having to dispose and re-initialize the kernel each time.
 
+###[[Examples]]
 
 
 ## Binaries
