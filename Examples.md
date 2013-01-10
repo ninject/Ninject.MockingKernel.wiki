@@ -33,13 +33,13 @@ This example uses the MoqMockingKernel. Please adapt accordingly if you use anot
         public MyTests()
         {
             this.kernel = new MoqMockingKernel();
+            this.kernel.Bind<IFoo>().To<MyFoo>();
         }
 
         [SetUp]
         public void SetUp()
         {
-            this.kernel.Reset();
-            this.kernel.Bind<IFoo>().To<MyFoo>();
+            this.kernel.Reset();            
         }
 
         [Test]
