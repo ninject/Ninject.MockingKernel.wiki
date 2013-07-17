@@ -17,4 +17,4 @@ This binding is only necessary if you want to refine your binding with the retur
 
 ## Binaries
 * Current release: [http://code.google.com/p/ninject2/downloads/list?q=Ninject.MockingKernel](http://code.google.com/p/ninject2/downloads/list?q=Ninject.MockingKernel)
-* Latest build: http://teamcity.codebetter.com/viewLog.html?buildTypeId=bt272&buildId=lastSuccessful&tab=artifacts
+* Latest build: https://teamcity.bbv.ch/viewLog.html?buildTypeId=bt34&buildId=lastSuccessful&tab=artifacts
