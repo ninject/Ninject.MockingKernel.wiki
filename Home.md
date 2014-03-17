@@ -14,6 +14,12 @@ This binding is only necessary if you want to refine your binding with the retur
 
 ###[[Examples]]
 
+## Update to a newer release of the mocking framework
+To use ```Ninject.MockingKernel``` with the latest mocking framework of your choice you just have to update the mocking framework in your project. E.g. for Moq execute the following command in the Nuget Package Manager Console (see also https://github.com/ninject/ninject.mockingkernel/pull/15#issuecomment-37828648)
+
+```
+Update-Package Moq
+```
 
 ## Binaries
 * Current release: [http://code.google.com/p/ninject2/downloads/list?q=Ninject.MockingKernel](http://code.google.com/p/ninject2/downloads/list?q=Ninject.MockingKernel)
