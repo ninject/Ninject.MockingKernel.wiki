@@ -1,4 +1,4 @@
-###Simple Example
+### Simple Example
 This example uses the MoqMockingKernel. Please adapt accordingly if you use another mocking framework.
 
     public interface IBar
